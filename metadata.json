@@ -1,0 +1,8 @@
+{
+  "name": "Remix: AIKO",
+  "description": "A living AI companion that grows stronger the more tasks it completes. Features beautiful titanium glassmorphic design, Room database state persistence, Gemini Grounding and Gmail/Calendar capabilities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
